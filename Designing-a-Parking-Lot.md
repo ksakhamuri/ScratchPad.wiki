@@ -8,8 +8,8 @@ Design:
 
 Classes:
 * Lot
-** _totalSpots_
-** _availableSpots_
++ _totalSpots_
++ _availableSpots_
 
 * Gate
 * Ticket
